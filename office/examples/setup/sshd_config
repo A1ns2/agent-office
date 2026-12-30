@@ -1,0 +1,17 @@
+# Settings for remote login on web-01
+Port 22
+ListenAddress 0.0.0.0
+
+# Who may come in
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords no
+PubkeyAuthentication yes
+MaxAuthTries 20
+#AllowUsers anna
+
+# Extras
+X11Forwarding yes
+ClientAliveInterval 300
+LogLevel VERBOSE
+Subsystem sftp /usr/lib/openssh/sftp-server
