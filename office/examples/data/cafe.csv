@@ -1,0 +1,36 @@
+date,month,kind,category,description,amount
+2026-10-01,October,expense,rent,Rent of the building,1850
+2026-10-01,October,income,sales,Three days of sales,1270
+2026-10-04,October,expense,stock,Coffee beans and milk,461
+2026-10-04,October,income,sales,Three days of sales,1305
+2026-10-07,October,income,sales,Three days of sales,1202
+2026-10-10,October,income,sales,Three days of sales,1352
+2026-10-11,October,expense,stock,Coffee beans and milk,458
+2026-10-13,October,income,sales,Three days of sales,1395
+2026-10-15,October,expense,energy,Gas and electricity,310
+2026-10-16,October,income,sales,Three days of sales,1229
+2026-10-18,October,expense,stock,Coffee beans and milk,413
+2026-10-19,October,income,sales,Three days of sales,1196
+2026-10-22,October,income,sales,Three days of sales,1184
+2026-10-24,October,expense,wages,Wages,3900
+2026-10-25,October,expense,stock,Coffee beans and milk,424
+2026-10-25,October,income,sales,Three days of sales,1160
+2026-10-28,October,income,sales,Three days of sales,1355
+2026-10-31,October,income,sales,Three days of sales,1298
+2026-11-01,November,expense,rent,Rent of the building,1850
+2026-11-01,November,income,sales,Three days of sales,1213
+2026-11-04,November,expense,stock,Coffee beans and milk,553
+2026-11-04,November,income,sales,Three days of sales,1217
+2026-11-07,November,income,sales,Three days of sales,1172
+2026-11-10,November,income,sales,Three days of sales,1150
+2026-11-11,November,expense,stock,Coffee beans and milk,547
+2026-11-13,November,expense,repairs,Repair of the coffee machine,2380
+2026-11-14,November,expense,repairs,Rent of a spare machine,290
+2026-11-15,November,expense,energy,Gas and electricity,365
+2026-11-18,November,expense,stock,Coffee beans and milk,523
+2026-11-19,November,income,sales,Three days of sales,1279
+2026-11-22,November,income,sales,Three days of sales,1124
+2026-11-24,November,expense,wages,Wages,3900
+2026-11-25,November,expense,stock,Coffee beans and milk,553
+2026-11-25,November,income,sales,Three days of sales,1291
+2026-11-28,November,income,sales,Three days of sales,1107
