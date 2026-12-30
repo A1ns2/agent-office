@@ -1,0 +1,45 @@
+name: Tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch: # by hand: the robot too
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    env:
+      AI_AGENTS: ${{ github.workspace }}/ai-agents
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: A1ns2/ai-agents
+          ref: 2c783768ce233a7107735f6e816b3c17d0c8f0c9
+          path: ai-agents
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: pip install -r ai-agents/requirements-dev.txt
+      - run: npm ci
+      - run: python -m pytest -q
+      - run: npm test
+      - name: A robot plays the whole game (slow without a graphics card)
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python tests/fake_office.py &
+          curl --fail --silent --retry 15 --retry-delay 1 --retry-all-errors http://localhost:8200/health
+          npm run play
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build --detach
+      - run: |
+          curl --fail --silent --retry 15 --retry-delay 1 --retry-all-errors http://localhost:8200/api/staff
+          test "$(docker compose exec -T office id -u)" != "0"
+      - if: failure()
+        run: docker compose logs
