@@ -1,0 +1,15 @@
+@font-face{font-family:Pixelify;src:url(pixelify.woff2)}
+@font-face{font-family:Atkinson;src:url(atkinson-400.woff2)}
+html,body{height:100%;margin:0;background:#1c2238;color:#fff;font:1.15rem/1.5 Atkinson,system-ui,sans-serif}
+main{height:100%;display:grid;place-content:center;justify-items:center;text-align:center;gap:.75rem;padding:0 2rem;box-sizing:border-box}
+h1{font:4rem/1 Pixelify,sans-serif;font-weight:400;margin:0}
+p{margin:0;max-width:44rem;white-space:pre-line}
+#lamps{display:flex;gap:.9rem;margin-top:.75rem}
+#lamps i{width:18px;height:18px;background:#3a4460;animation:lamp 2.5s infinite}
+#lamps i:nth-child(1){--on:#e0714f}#lamps i:nth-child(2){--on:#3fb3c6;animation-delay:.25s}#lamps i:nth-child(3){--on:#83bd68;animation-delay:.5s}#lamps i:nth-child(4){--on:#d99a45;animation-delay:.75s}#lamps i:nth-child(5){--on:#b478c0;animation-delay:1s}
+@keyframes lamp{0%,60%,100%{background:#3a4460}20%{background:var(--on)}}
+button{font:inherit;padding:.55rem 1.1rem;border:3px solid #fff;background:#fff;color:#1c2238;cursor:pointer}
+button#download{background:none;color:#fff}
+button:focus-visible{outline:3px solid #ffe45c;outline-offset:3px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){#lamps i{animation:none;background:var(--on)}}
