@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Office</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/game/main.js"></script>
+</head>
+<body>
+<canvas id="world" role="img" aria-label="An office that you walk through. Use the Staff button to talk to the agents without walking."></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="dot" aria-hidden="true"></div>
+<header>
+<h1>Agent Office</h1>
+<nav>
+<button id="view">From above</button>
+<button id="meet">Meeting</button>
+<button id="cases">Cases <span id="score"></span></button>
+<button id="staff">Staff</button>
+<button id="sound"></button>
+<button id="help">Help</button>
+<button id="quit" hidden>Quit</button></nav>
+</header>
+<div id="calls" role="status"></div>
+<p id="warning" role="alert" hidden></p>
+<canvas id="map" role="img" aria-label="Map of the office"></canvas>
+<div id="live"><b id="live-count"></b><span id="live-text"></span></div>
+<div id="crew" role="group" aria-label="Staff"></div>
+<div id="picked" hidden><b id="picked-name"></b><span id="picked-job"></span><button id="picked-chat"></button><button id="picked-walk">Walk there</button></div>
+<div id="stick" hidden aria-hidden="true"><i></i></div>
+<p id="subtitle" role="status" hidden></p>
+<button id="prompt" hidden></button>
+<div id="keys" role="group" aria-label="Piano" hidden></div>
+<dialog id="panel" aria-labelledby="panel-title"></dialog>
+<div id="cover" role="status"></div>
+<div id="loading"><strong>Agent Office</strong><p id="loading-text">Opening the doors</p><div><i id="bar"></i></div></div>
+<noscript>This game needs JavaScript.</noscript>
+</body>
+</html>
